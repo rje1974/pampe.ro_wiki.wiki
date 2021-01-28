@@ -1,0 +1,1 @@
+El mantenimiento de las estaciones es ineludible. Al estar las mismas expuestas al exterior hace que el polvo y otras elementos se acumulen en su interior. Tambien los insectos y las aves juegan su parte. Arañas realizan sus telas sobre ellas y los pajaros utilizan el pluviometro como hinodoro.

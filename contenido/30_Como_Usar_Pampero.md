@@ -7,3 +7,5 @@ Esta es explicación sobre como utilizar pampe.ro
 
 
 [Como usar la app]()
+
+[Mantenimiento equipos](31_Mantenimiento_Estaciones)
